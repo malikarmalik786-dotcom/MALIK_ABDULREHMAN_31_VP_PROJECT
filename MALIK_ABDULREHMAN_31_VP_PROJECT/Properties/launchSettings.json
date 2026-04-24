@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "MALIK_ABDULREHMAN_31_VP_PROJECT": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
